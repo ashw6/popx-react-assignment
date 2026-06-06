@@ -1,0 +1,39 @@
+.btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #6C25FF;
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #5a1fe6;
+}
+
+.btn-primary:disabled {
+  background-color: #CBCBCB;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #cebafb;
+  color: #1d2226;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #b8a0f0;
+}
+
+.btn-disabled {
+  background-color: #CBCBCB;
+  color: #ffffff;
+  cursor: not-allowed;
+}
